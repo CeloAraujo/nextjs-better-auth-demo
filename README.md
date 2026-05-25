@@ -7,7 +7,6 @@ Demo extremamente simples de autenticação com GitHub usando Better Auth, Next.
 - ✅ Login/Signup via GitHub OAuth
 - ✅ Página Home mostrando estado da sessão
 - ✅ Persistência local com SQLite
-- ✅ UI bonita com Tailwind CSS
 
 ## 📋 Pré-requisitos
 
